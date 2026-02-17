@@ -1,0 +1,7 @@
+faturamento = 1000
+custo = 600
+lucro = faturamento - custo
+margem = (lucro / faturamento) * 100  
+
+print ("lucro: ", lucro)
+print ("margem:" margem)
